@@ -1,0 +1,8 @@
+.DS_Store
+
+# Local signing and passkey domain overrides.
+Config/Local.xcconfig
+
+# Xcode local user state.
+xcuserdata/
+*.xcuserstate

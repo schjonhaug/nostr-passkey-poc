@@ -1,0 +1,7 @@
+APP_DEVELOPMENT_TEAM =
+APP_BUNDLE_IDENTIFIER = dev.example.nostrpasskeypoc
+PASSKEY_RELYING_PARTY_ID = example.com
+
+// Create Config/Local.xcconfig from Config/Local.xcconfig.example to override
+// these values for local signing and passkey testing.
+#include? "Local.xcconfig"

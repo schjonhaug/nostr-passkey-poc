@@ -1,0 +1,7 @@
+// Copy this file to Config/Local.xcconfig and set values for your Apple
+// Developer account, app identifier, and passkey relying-party domain.
+// Config/Local.xcconfig is gitignored.
+
+APP_DEVELOPMENT_TEAM = YOUR_TEAM_ID
+APP_BUNDLE_IDENTIFIER = com.example.nostrpasskeypoc
+PASSKEY_RELYING_PARTY_ID = example.com
